@@ -88,7 +88,7 @@ namespace RocketContentAPI.Components
         {
             CacheFileUtils.ClearAllCache(_info.PortalId,_moduleRef);
             // clear cache for satilite modules.
-            var filter = " and [XMLdata].value('(genxml/settings/dataref)[1]','nvarchar(max)') = '" + _info.GUIDKey + "' ";
+            var filter = " and [XMLdata].value('(genxml/settings/dataref)[1]','nvarchar(max)') = '" + _info.GUIDKey.Replace("'", "''") + "' ";
             var l = _objCtrl.GetList(_info.PortalId, -1, "MODSETTINGS", filter);
             foreach (var m in l)
             {
