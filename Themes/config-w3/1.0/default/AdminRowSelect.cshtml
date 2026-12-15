@@ -35,9 +35,10 @@
     @foreach (var articleRow in articleData.GetRows())
     {
         <li class="w3-padding w3-border-0" style="list-style-type:none;">
-            <div id="@articleRow.RowKey" class="w3-card w3-padding w3-theme-l3 selectedrow w3-display-container w3-row" style="cursor:grab;">
-
-
+            <div id="@articleRow.RowKey" class="w3-card w3-padding w3-theme-l3 selectedrow w3-display-container w3-row">
+                <div class="w3-display-topright">
+                    <span class="w3-button drag_handle" style="width:40px;height:40px;padding:8px 0;cursor:grab;"><span class="material-icons">drag_indicator</span></span>
+                </div>
                 @if (articleRow.Info.GetXmlProperty("genxml/lang/genxml/textbox/title") != "")
                 {
                     <b>@articleRow.Info.GetXmlProperty("genxml/lang/genxml/textbox/title")</b>
@@ -80,6 +81,7 @@
         $('#' + $('#rowkey').val()).addClass('w3-theme-l3');
 
         $("#rowselectdata").sortable({
+            handle: '.drag_handle',
             sort: function (event, ui) {
                 ui.helper.css({ 'top': ui.position.top + $(window).scrollTop() + 'px' });
             },
