@@ -17,8 +17,8 @@
     <Reference Include="Newtonsoft.Json">
       <HintPath>..\..\DNNrocket\API\_external\Newtonsoft.Json.dll</HintPath>
     </Reference>
-    <Reference Include="RazorEngine">
-      <HintPath>..\..\DNNrocket\RocketEndInstall\_external\RazorEngine.dll</HintPath>
+    <Reference Include="RocketRazorEngine">
+      <HintPath>..\..\DNNrocket\RocketEndInstall\_external\RocketRazorEngine.dll</HintPath>
     </Reference>
   </ItemGroup>
 
