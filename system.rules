@@ -159,7 +159,7 @@
           <securityrolesmanager>0</securityrolesmanager>
           <securityroleseditor>0</securityroleseditor>
           <securityrolescollaborator>0</securityrolescollaborator>
-          <securityrolesregisteredusers>1</securityrolesregisteredusers>
+          <securityrolesregisteredusers>0</securityrolesregisteredusers>
           <securityrolessubscribers>0</securityrolessubscribers>
           <securityrolesall>0</securityrolesall>
         </radio>
